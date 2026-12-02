@@ -1,0 +1,6 @@
+{
+  "name": "Cubicaje y Tarimas — Stretch Film",
+  "description": "Calculadora industrial híbrida para órdenes de producción de stretch film (Rebobinado y Preestirado): tarimas para cliente, bobinas madre y tarimas de centros.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
